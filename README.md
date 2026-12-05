@@ -40,7 +40,14 @@ I lead the game direction, editorial tone and playtesting, with AI-assisted impl
 
 ## Beyond the models
 
-I also work in Japanese-to-Chinese game localisation. Working closely with dialogue has made me attentive to how much a small change in wording can change what someone understands.
+I also work in Japanese-to-Simplified-Chinese game localisation. Working closely with dialogue has made me attentive to how much a small change in wording can change what someone understands.
+
+**Selected titles I've contributed to:**
+
+- The Hundred Line -Last Defense Academy-
+- WHITE ALBUM2
+- Wizardry Variants Daphne
+- 呪術廻戦 ファントムパレード
 
 I work across Chinese, Japanese and English. Outside research: speculative fiction, football, and games with worlds worth getting lost in.
 
